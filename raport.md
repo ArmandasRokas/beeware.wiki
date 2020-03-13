@@ -23,11 +23,18 @@ Da jeg deltog kun i 13ugers forløb og gruppen fortsat arbejdet i 3-ugers. Så j
 
 ### Launch screen
 
+ulemepr ved denne udvikling, at der kan ikke laves animationer. Der findes nogen aldre maader at lave det ved at bruge timers, men det vil give extra delay for brugren  og det er en aldre maade at gore det. Selvfolgelig det er altid dejligt med animatione, men det skal ikke gore en langsomeere oplevelse  mere end nodvendigt 
+https://medium.com/pixplicity/animating-a-single-item-from-a-layer-list-97a8090b3539
+
 Displaying a launch screen can decrease the sense of a long load time, and has the potential to add delight to the user experience. - https://material.io/design/communication/launch-screen.html#usage
 
 
 
 https://developer.android.com/topic/performance/vitals/launch-time
+
+
+
+- Til at understøtte forskellige skærm størrelse blev der laver flere størrelse billeder og lagt til mapper(`drawable-mdpi`50%, `drawable-xhdpi` 100%,  `drawable-xxxhdpi` 200%), som automatisk bliver brugt af smartphones i forhold til deres skærmstørrelse  . Ref: https://developer.android.com/training/multiscreen/screendensities
 
 ### Onboarding
 
